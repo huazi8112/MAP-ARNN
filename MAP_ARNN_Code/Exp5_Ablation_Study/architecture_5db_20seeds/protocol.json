@@ -1,0 +1,56 @@
+{
+  "seeds": [
+    6001,
+    6002,
+    6003,
+    6004,
+    6005,
+    6006,
+    6007,
+    6008,
+    6009,
+    6010,
+    6011,
+    6012,
+    6013,
+    6014,
+    6015,
+    6016,
+    6017,
+    6018,
+    6019,
+    6020
+  ],
+  "indicator_snr_db": 5,
+  "architecture_snr_db": 5,
+  "train_end": 800,
+  "calibration_indices": [
+    1101,
+    1350
+  ],
+  "stationary_indices": [
+    1351,
+    2991
+  ],
+  "drift_indices": [
+    3000,
+    3700
+  ],
+  "null_evaluation_indices": [
+    3000,
+    4489
+  ],
+  "threshold": 0.85,
+  "auc": "drift versus null scores at identical indices 3000..3700",
+  "noise": "one noise realization and common baseline-power sigma per pair",
+  "source_fixes": [
+    "Monitoring target aligned to t..t+8, consistent with last input t-1 and training target",
+    "Bias trend bonus included during calibration using the same fixed historical 250-sample baseline as monitoring"
+  ],
+  "statistics": "No hypothesis tests or CIs",
+  "selection": "Full AUC descending, restricted delay ascending, null FPR ascending, seed ascending",
+  "groups": [
+    "Architecture"
+  ],
+  "reuse": "5 dB ridge indicators from prior indicator runs; No MAP retrained on the same paired data"
+}

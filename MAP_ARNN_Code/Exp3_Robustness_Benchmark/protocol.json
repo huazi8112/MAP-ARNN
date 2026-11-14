@@ -1,0 +1,19 @@
+{
+  "seed_start": 4001,
+  "seed_stop_exclusive": 4101,
+  "seed_count": 100,
+  "shards": 10,
+  "original_sha256": "4cd4ab371fd6f5ad9ba87d81d06921d07598c1f17b2490a7c6bd4dc0f99cf505",
+  "changes": [
+    "Preserve numpy state around fixed lifting map only",
+    "External repetition seeds",
+    "Capture raw loop histories; retain original scoring, padding, thresholds"
+  ],
+  "analysis": "SNR uses original padded score axis. Sensitivity uses captured loop index. A 7-second restricted first post-drift crossing is used; the variance baseline retains 10-step persistence.",
+  "notes": [
+    "RC internal seed 42 is retained",
+    "The legacy sensitivity absolute timing error includes pre-drift alarms and a 15-second sentinel",
+    "The legacy SNR FPR includes the disabled prefix",
+    "Reported score times are offline score times rather than end-to-end online latency"
+  ]
+}
